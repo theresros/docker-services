@@ -1,0 +1,42 @@
+version: "3.9"
+
+services:
+  prime:
+    build: ./prime
+    container_name: prime-service
+
+  evenodd:
+    build: ./evenodd
+    container_name: evenodd-service
+
+  factorial:
+    build: ./factorial
+    container_name: factorial-service
+
+  fibonacci:
+    build: ./fibonacci
+    container_name: fibonacci-service
+
+  armstrong:
+    build: ./armstrong
+    container_name: armstrong-service
+
+  palindrome:
+    build: ./palindrome
+    container_name: palindrome-service
+
+  gcdlcm:
+    build: ./gcdlcm
+    container_name: gcdlcm-service
+
+  sumdigits:
+    build: ./sumdigits
+    container_name: sumdigits-service
+
+  reversenumber:
+    build: ./reversenumber
+    container_name: reversenumber-service
+
+  perfectnumber:
+    build: ./perfectnumber
+    container_name: perfectnumber-service
